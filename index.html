@@ -342,11 +342,11 @@ img{max-width:100%;display:block;}
     </div>
 
     <div class="card c-stat">
-      <p class="stat-num">14<i>款</i></p>
+      <p class="stat-num" data-stat="count">15<i>款</i></p>
       <p class="stat-lbl">上架的 AI 技能包</p>
     </div>
     <div class="card c-stat">
-      <p class="stat-num" data-stat="total">9,000<i>+</i></p>
+      <p class="stat-num" data-stat="total">18,684<i>+</i></p>
       <p class="stat-lbl">累计下载</p>
     </div>
     <div class="card c-stat">
@@ -375,7 +375,7 @@ img{max-width:100%;display:block;}
         <div class="exp-item">
           <p class="exp-yrs">2<i>年</i></p>
           <p class="exp-t">AI 应用实践</p>
-          <p class="exp-d">别人还在讨论 AI 能不能用，我已经交出去四套跑在客户那里的系统，上架了 14 款技能包。</p>
+          <p class="exp-d">别人还在讨论 AI 能不能用，我已经交出去四套跑在客户那里的系统，上架了 <span data-stat="count-plain">15</span> 款技能包。</p>
         </div>
       </div>
       <blockquote class="pull-q">
@@ -435,26 +435,26 @@ img{max-width:100%;display:block;}
 
     <div class="card c-tools" id="tools">
       <div class="sh"><span class="no">03</span><h2>一人的工具箱</h2></div>
-      <p class="tools-lead">八年工程师攒下的工序经验，十年合伙人教会我哪一步最磨人。我把这些磨人的活儿做成了 14 款 AI 技能包，上架腾讯 SkillHub，被下载了 9,000 多次——下载的人大多是我没见过的硬件工程师。</p>
+      <p class="tools-lead">八年工程师攒下的工序经验，十年合伙人教会我哪一步最磨人。我把这些磨人的活儿做成了 <span data-stat="count-plain">15</span> 款 AI 技能包，上架腾讯 SkillHub，被下载了 <span data-stat="total-wan">1.8 万</span>多次——下载的人大多是我没见过的硬件工程师。</p>
       <div class="tool-list">
         <div class="tool-item">
           <span class="tool-idx">a.</span>
           <span class="tool-n">BOM 六分类整理<i>电子 / 五金 / 塑胶 / CNC / 辅料 / 包装</i></span>
-          <span class="tool-dl" data-skill="bom-organizer-hardware">1,928 次下载</span>
+          <span class="tool-dl" data-skill="bom-organizer-hardware">4,578 次下载</span>
         </div>
         <div class="tool-item">
           <span class="tool-idx">b.</span>
           <span class="tool-n">SMT BOM 上机整理<i>贴片厂直用格式</i></span>
-          <span class="tool-dl" data-skill="jlc-bom-converter">1,757 次下载</span>
+          <span class="tool-dl" data-skill="jlc-bom-converter">4,349 次下载</span>
         </div>
         <div class="tool-item">
           <span class="tool-idx">c.</span>
           <span class="tool-n">硬件项目排期<i>EVT / DVT / PVT 全流程</i></span>
-          <span class="tool-dl" data-skill="hardware-project-scheduler">1,262 次下载</span>
+          <span class="tool-dl" data-skill="hardware-project-scheduler">2,060 次下载</span>
         </div>
         <div class="tool-item" style="border-bottom:none;">
           <span class="tool-idx">+</span>
-          <span class="tool-n" style="color:var(--ink-2);">其余 11 款覆盖智能硬件开发专家团、PRD 拆解、注塑模具估价、供应商资料管理、风险登记、立项评估等环节</span>
+          <span class="tool-n" style="color:var(--ink-2);">其余 <span data-stat="rest">12</span> 款覆盖智能硬件开发专家团、PRD 拆解、注塑模具估价、采购文件脱敏、风险登记、立项评估等环节</span>
         </div>
         <div class="tool-item" style="border-bottom:none;grid-column:span 2;padding-left:0;border-left:none;">
           <span class="tool-idx"></span>
@@ -497,7 +497,7 @@ img{max-width:100%;display:block;}
   </div>
 
   <footer class="footer">
-    <p>本页由我本人维护 · 最近更新 2026.10</p>
+    <p>本页由我本人维护 · 最近更新 2026.12</p>
     <p>lina354095137.github.io</p>
   </footer>
 
@@ -513,7 +513,7 @@ img{max-width:100%;display:block;}
       });
       var t=document.querySelector('[data-stat="total"]');
       if(t&&d.total){t.childNodes[0].nodeValue=d.total.toLocaleString('en-US');}
-      var u=document.getElementById('stats-updated');
+      var g=function(k){return document.querySelector('[data-stat="'+k+'"]');};var c=g('count');if(c&&d.count){c.childNodes[0].nodeValue=d.count;}document.querySelectorAll('[data-stat="count-plain"]').forEach(function(el){if(d.count){el.textContent=d.count;}});var r=g('rest');if(r&&d.count){r.textContent=Math.max(0,d.count-3);}var w=g('total-wan');if(w&&d.total){w.textContent=(Math.floor(d.total/1000)/10)+' 万 ';}var u=document.getElementById('stats-updated');
       if(u&&d.updatedAt){u.textContent=' · 数据每日同步自 SkillHub（'+d.updatedAt.slice(0,10)+' 更新）';}
     }).catch(function(){});
   }catch(e){}
