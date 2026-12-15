@@ -513,7 +513,7 @@ img{max-width:100%;display:block;}
       });
       var t=document.querySelector('[data-stat="total"]');
       if(t&&d.total){t.childNodes[0].nodeValue=d.total.toLocaleString('en-US');}
-      var g=function(k){return document.querySelector('[data-stat="'+k+'"]');};var c=g('count');if(c&&d.count){c.childNodes[0].nodeValue=d.count;}document.querySelectorAll('[data-stat="count-plain"]').forEach(function(el){if(d.count){el.textContent=d.count;}});var r=g('rest');if(r&&d.count){r.textContent=Math.max(0,d.count-3);}var w=g('total-wan');if(w&&d.total){w.textContent=(Math.floor(d.total/1000)/10)+' 万 ';}var u=document.getElementById('stats-updated');
+      var g=function(k){return document.querySelector('[data-stat="'+k+'"]');};var c=g('count');if(c&&d.count){c.childNodes[0].nodeValue=d.count;}document.querySelectorAll('[data-stat="count-plain"]').forEach(function(el){if(d.count){el.textContent=d.count;}});var r=g('rest');if(r&&d.count){r.textContent=Math.max(0,d.count-3);}var w=g('total-wan');if(w&&d.total){w.textContent=(Math.floor(d.total/1000)/10)+' 万';}var u=document.getElementById('stats-updated');
       if(u&&d.updatedAt){u.textContent=' · 数据每日同步自 SkillHub（'+d.updatedAt.slice(0,10)+' 更新）';}
     }).catch(function(){});
   }catch(e){}
