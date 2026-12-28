@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-28T07:52:40+08:00",
-  "total": 21361,
+  "updatedAt": "2026-12-29T07:52:38+08:00",
+  "total": 21617,
   "count": 15,
   "skills": {
     "bom-organizer-hardware": {
       "name": "BOM 六分类整理",
-      "downloads": 5240
+      "downloads": 5285
     },
     "jlc-bom-converter": {
       "name": "SMT BOM 上机整理",
-      "downloads": 4992
+      "downloads": 5053
     },
     "hardware-project-scheduler": {
       "name": "硬件项目排期",
-      "downloads": 2242
+      "downloads": 2266
     },
     "intelligent-hardware-expert-team": {
       "name": "智能硬件开发专家团",
-      "downloads": 1755
+      "downloads": 1793
     },
     "prd-decompose-hardware": {
       "name": "PRD 拆解",
-      "downloads": 1561
+      "downloads": 1567
     },
     "injection-mold-pricing": {
       "name": "注塑模具估价",
-      "downloads": 1109
+      "downloads": 1122
     },
     "skill-health-manager": {
       "name": "技能健康管理",
@@ -33,35 +33,35 @@
     },
     "smart-hardware-pm-evaluator": {
       "name": "立项评估",
-      "downloads": 906
+      "downloads": 920
     },
     "price-pool-manager": {
       "name": "采购助手",
-      "downloads": 460
+      "downloads": 464
     },
     "hw-risk-register": {
       "name": "风险管理",
-      "downloads": 798
+      "downloads": 812
     },
     "hw-issue-tracker": {
       "name": "问题跟踪",
-      "downloads": 559
+      "downloads": 577
     },
     "hw-datasheet-compare": {
       "name": "电子物料规格书对比",
-      "downloads": 792
+      "downloads": 807
     },
     "excel-to-aitable-migration": {
       "name": "采购业务进度管理表搭建助手",
-      "downloads": 127
+      "downloads": 129
     },
     "controlled-doc-registry": {
       "name": "受控文件管理台账搭建助手",
-      "downloads": 108
+      "downloads": 109
     },
     "procurement-outbound-redact": {
       "name": "采购对外文件脱敏助手",
-      "downloads": 114
+      "downloads": 115
     }
   }
 }
